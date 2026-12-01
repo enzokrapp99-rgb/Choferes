@@ -112,3 +112,35 @@ export function downloadBlob(blob, name) {
   a.remove()
   setTimeout(() => URL.revokeObjectURL(a.href), 4000)
 }
+
+const rad = (x) => (x * Math.PI) / 180
+export const distM = (a, b) => {
+  const dLat = rad(b.lat - a.lat), dLng = rad(b.lng - a.lng)
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(dLng / 2) ** 2
+  return 6371000 * 2 * Math.asin(Math.sqrt(h))
+}
+// Cliente guardado más cercano (funciona sin internet). Devuelve { nombre, m } o null.
+export function cercano(pos, clientes, max = 400) {
+  let best = null
+  for (const c of clientes) {
+    if (c.lat == null || c.lng == null) continue
+    const m = distM(pos, { lat: +c.lat, lng: +c.lng })
+    if (m <= max && (!best || m < best.m)) best = { nombre: c.nombre, m: Math.round(m) }
+  }
+  return best
+}
+// Nombre del lugar / dirección por internet (OpenStreetMap Nominatim). null si no hay datos o sin conexión.
+export async function lugar(pos, ms = 8000) {
+  const ctl = new AbortController()
+  const t = setTimeout(() => ctl.abort(), ms)
+  try {
+    const r = await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=18&addressdetails=1&accept-language=es&lat=${pos.lat}&lon=${pos.lng}`, { signal: ctl.signal })
+    if (!r.ok) return null
+    const d = await r.json()
+    const a = d.address || {}
+    const calle = [a.road, a.house_number].filter(Boolean).join(' ')
+    const zona = a.suburb || a.village || a.town || a.city || a.municipality || a.county
+    const nombre = d.name && d.name !== a.road ? d.name : ''
+    return [nombre, calle, zona].filter(Boolean).join(', ') || null
+  } catch { return null } finally { clearTimeout(t) }
+}
