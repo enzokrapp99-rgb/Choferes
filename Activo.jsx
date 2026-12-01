@@ -20,7 +20,7 @@ export default function Activo({ viaje, setViaje, clientes, setClientes, onCerra
     const pos = await getPos()
     upd(p.uid, (q) => ({ ...q, hitos: { ...q.hitos, [k]: { t: Date.now(), lat: pos?.lat ?? null, lng: pos?.lng ?? null } } }))
     setBusy(null)
-    if (!pos) alert('Hito registrado sin GPS (no se pudo obtener ubicación).')
+    if (!pos) alert('Hito registrado sin GPS. ' + getPos.error)
   }
   const borrarHito = (p, k) => {
     if (!confirm('¿Borrar este registro?')) return
@@ -34,7 +34,7 @@ export default function Activo({ viaje, setViaje, clientes, setClientes, onCerra
     setLoc(true)
     const pos = await getPos()
     setLoc(false)
-    if (!pos) return alert('No se pudo obtener el GPS. Revisá que la ubicación esté activada.')
+    if (!pos) return alert('No se pudo obtener el GPS. ' + getPos.error)
     wa(`📍 Ubicación actual · ${viaje.chofer} (${viaje.patente})\n${mapsLink(pos.lat, pos.lng)}`)
   }
   const cerrar = () => {

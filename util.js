@@ -22,15 +22,31 @@ export const abrir = (url) => {
 }
 export const wa = (text) => abrir('https://wa.me/?text=' + encodeURIComponent(text))
 
-export const getPos = () =>
-  new Promise((res) => {
-    if (!navigator.geolocation) return res(null)
-    navigator.geolocation.getCurrentPosition(
-      (p) => res({ lat: +p.coords.latitude.toFixed(6), lng: +p.coords.longitude.toFixed(6) }),
-      () => res(null),
-      { enableHighAccuracy: true, timeout: 15000, maximumAge: 10000 }
-    )
-  })
+const MOTIVOS = {
+  1: 'Permiso de ubicación denegado. Activalo para este sitio en los ajustes del navegador y del teléfono.',
+  2: 'El dispositivo no pudo determinar la ubicación (probá al aire libre o con datos/Wi-Fi activados).',
+  3: 'Se agotó el tiempo esperando el GPS.'
+}
+const pedir = (alta) =>
+  new Promise((res, rej) =>
+    navigator.geolocation.getCurrentPosition(res, rej, { enableHighAccuracy: alta, timeout: alta ? 12000 : 20000, maximumAge: alta ? 10000 : 120000 })
+  )
+export const getPos = async () => {
+  getPos.error = ''
+  if (!navigator.geolocation) { getPos.error = 'Este navegador no soporta ubicación.'; return null }
+  let err
+  for (const alta of [true, false]) {
+    try {
+      const p = await pedir(alta)
+      return { lat: +p.coords.latitude.toFixed(6), lng: +p.coords.longitude.toFixed(6) }
+    } catch (e) {
+      err = e
+      if (e.code === 1) break
+    }
+  }
+  getPos.error = MOTIVOS[err?.code] || 'Error de ubicación desconocido.'
+  return null
+}
 
 export function parseMapsLink(s = '') {
   let t = s
