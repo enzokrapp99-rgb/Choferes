@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Camera, X, Send, Save } from 'lucide-react'
-import { TIPOS, enviarNovedad } from '../lib/report'
-import { compressImage, getPos, uid, wa } from '../lib/util'
+import { TIPOS, enviarNovedad } from './report'
+import { compressImage, getPos, uid, wa } from './util'
 
 export default function Novedad({ viaje, parada, onSave, onClose }) {
   const [tipo, setTipo] = useState('Demora')

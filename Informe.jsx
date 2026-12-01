@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { X, Send, Copy, FileDown, Table, Check } from 'lucide-react'
-import { textoResumen, csv, exportPDF } from '../lib/report'
-import { wa, downloadBlob, fmtFechaCorta } from '../lib/util'
+import { textoResumen, csv, exportPDF } from './report'
+import { wa, downloadBlob, fmtFechaCorta } from './util'
 
 export default function Informe({ viaje, onClose }) {
   const txt = textoResumen(viaje)

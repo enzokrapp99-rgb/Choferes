@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react'
 import { Plus, Pencil, Trash2, Download, Upload, Search, X, Link2, Save } from 'lucide-react'
-import { norm, parseMapsLink, downloadBlob } from '../lib/util'
+import { norm, parseMapsLink, downloadBlob } from './util'
 import { Badge } from './Carga'
 
 const VACIO = { nombre: '', codigo: '', categoria: 'C', direccion: '', lat: null, lng: null }

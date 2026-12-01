@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Navigation, MapPin, Truck, FileText, CheckCircle2, Crosshair, AlertTriangle, Flag, Send, Loader2 } from 'lucide-react'
-import { dirUrl, abrir, getPos, mapsLink, wa, fmtHora, dur, fmtFecha } from '../lib/util'
-import { HITOS, tiempos, enviarNovedad } from '../lib/report'
+import { dirUrl, abrir, getPos, mapsLink, wa, fmtHora, dur, fmtFecha } from './util'
+import { HITOS, tiempos, enviarNovedad } from './report'
 import { Badge } from './Carga'
 import Novedad from './Novedad'
 

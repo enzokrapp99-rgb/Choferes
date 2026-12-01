@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Search, Plus, Check, ArrowUp, ArrowDown, X, Send, Play } from 'lucide-react'
-import { norm, uid, wa } from '../lib/util'
-import { textoInicio } from '../lib/report'
+import { norm, uid, wa } from './util'
+import { textoInicio } from './report'
 
 const ORD = { A: 0, B: 1, C: 2 }
 const COL = { A: 'bg-signal text-black', B: 'bg-info text-black', C: 'bg-zinc-500 text-black' }

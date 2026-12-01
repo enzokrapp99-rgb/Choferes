@@ -1,5 +1,5 @@
 import { Trash2, ChevronRight } from 'lucide-react'
-import { fmtFecha, fmtHora, dur } from '../lib/util'
+import { fmtFecha, fmtHora, dur } from './util'
 
 export default function Historial({ historial, setHistorial, onAbrir }) {
   const borrar = (id) => confirm('¿Eliminar este viaje del historial?') && setHistorial((h) => h.filter((v) => v.id !== id))

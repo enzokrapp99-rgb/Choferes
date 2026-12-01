@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import { Truck, History, Settings } from 'lucide-react'
-import base from './data/clientes.json'
-import { useLS, uid } from './lib/util'
-import Carga from './components/Carga'
-import Activo from './components/Activo'
-import Historial from './components/Historial'
-import Config from './components/Config'
-import Informe from './components/Informe'
+import base from './clientes.json'
+import { useLS, uid } from './util'
+import Carga from './Carga'
+import Activo from './Activo'
+import Historial from './Historial'
+import Config from './Config'
+import Informe from './Informe'
 
 export default function App() {
   const [tab, setTab] = useState('viaje')
