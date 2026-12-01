@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-ink text-white antialiased; -webkit-tap-highlight-color: transparent; overscroll-behavior-y: contain; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+}
+@layer components {
+  .btn { @apply min-h-[56px] px-4 rounded-2xl font-bold text-base flex items-center justify-center gap-2 active:scale-[.97] transition disabled:opacity-50 select-none; }
+  .btn-p { @apply btn bg-signal text-black; }
+  .btn-s { @apply btn bg-panel2 text-white border border-line; }
+  .btn-g { @apply btn bg-ok text-black; }
+  .btn-w { @apply btn bg-[#25D366] text-black; }
+  .btn-d { @apply btn bg-danger text-white; }
+  .card { @apply bg-panel rounded-2xl border border-line p-3; }
+  .inp { @apply w-full min-h-[56px] rounded-2xl bg-panel2 border-2 border-line px-4 text-lg text-white placeholder:text-zinc-500 outline-none focus:border-signal; }
+  .lbl { @apply text-sm font-semibold text-zinc-300 mb-1 block; }
+}

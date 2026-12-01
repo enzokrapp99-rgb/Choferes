@@ -1,0 +1,4925 @@
+[
+ {
+  "id": 1,
+  "nombre": "GRUPO PEÑAFLOR S.A.U.",
+  "codigo": "133273",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 2,
+  "nombre": "BODEGAS ESMERALDA SA",
+  "codigo": "133264",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 3,
+  "nombre": "FECOVITA FED DE COOP VITIVIN ARG",
+  "codigo": "133285",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 4,
+  "nombre": "BGAS Y VDOS PASCUAL TOSO",
+  "codigo": "133312",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 5,
+  "nombre": "LA AGRICOLA SA",
+  "codigo": "133282",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 6,
+  "nombre": "BODEGAS CHANDON SA",
+  "codigo": "133290",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 7,
+  "nombre": "BODEGAS SALENTEIN SA",
+  "codigo": "133328",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 8,
+  "nombre": "LA RURAL VDOS Y BGAS SA",
+  "codigo": "133267",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 9,
+  "nombre": "BODEGA NORTON SA",
+  "codigo": "133271",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 10,
+  "nombre": "LEONCIO ARIZU S.A.",
+  "codigo": "133258",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 11,
+  "nombre": "TRIVENTO BGAS Y VDOS SA",
+  "codigo": "133309",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 12,
+  "nombre": "MOLINOS RIO DE LA PLATA S.A.",
+  "codigo": "133707",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 13,
+  "nombre": "COSMOPOLITAN SOCIEDAD ANONIMA",
+  "codigo": "190864",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 14,
+  "nombre": "BODEGA DANTE ROBINO S.A.",
+  "codigo": "133275",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 15,
+  "nombre": "BGAS Y VDOS RUBINO HNOS",
+  "codigo": "133816",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 16,
+  "nombre": "PERNOD RICARD ARGENTINA S.R.L.",
+  "codigo": "133332",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 17,
+  "nombre": "BODEGAS Y VIÑEDOS LOPEZ SAIYC",
+  "codigo": "133268",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 18,
+  "nombre": "GRUPO AVINEA S.A.",
+  "codigo": "133313",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 19,
+  "nombre": "FINCA LA CELIA SA",
+  "codigo": "133348",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 20,
+  "nombre": "ESTAB VITIV ESCORIHUELA SA",
+  "codigo": "133281",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 21,
+  "nombre": "VALENTIN BIANCHI SACIF",
+  "codigo": "133259",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 22,
+  "nombre": "Fratelli Branca Destilerías S.A.",
+  "codigo": "189998",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 23,
+  "nombre": "ALMABRAS SA",
+  "codigo": "164324",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 24,
+  "nombre": "VIÑA LAS PERDICES S.A.",
+  "codigo": "153695",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 25,
+  "nombre": "TOTALS S.A.",
+  "codigo": "133592",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 26,
+  "nombre": "DOMAINE BOUSQUET S.A.",
+  "codigo": "153808",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 27,
+  "nombre": "VIÑA DOÑA PAULA SA",
+  "codigo": "133373",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 28,
+  "nombre": "CODORNIU ARGENTINA SA",
+  "codigo": "133353",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 29,
+  "nombre": "BLEND DE TINTOS SAS",
+  "codigo": "190150",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 30,
+  "nombre": "FINCA LA PRUDENCIA SRL",
+  "codigo": "164362",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 31,
+  "nombre": "ARTEL INC.",
+  "codigo": "133806",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 32,
+  "nombre": "AITOR IDER BALBO S.A.A.C.I.",
+  "codigo": "175906",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 33,
+  "nombre": "R.P.B. SOCIEDAD ANONIMA",
+  "codigo": "158476",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 34,
+  "nombre": "BODEGAS FABRE S.A.",
+  "codigo": "133340",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 35,
+  "nombre": "BELHARA ESTATE SA",
+  "codigo": "166733",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 36,
+  "nombre": "FRANCISCO MORENO E HIJO S.A.",
+  "codigo": "192501",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 37,
+  "nombre": "BODEGA ANTIGAL SA",
+  "codigo": "133556",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 38,
+  "nombre": "DOMINIO DEL PLATA SA",
+  "codigo": "133327",
+  "categoria": "A",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 39,
+  "nombre": "CEPAS ARGENTINAS S.A.",
+  "codigo": "158766",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 40,
+  "nombre": "GRUPO COLOME S.A.",
+  "codigo": "133391",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 41,
+  "nombre": "PUTRUELE HERMANOS SA",
+  "codigo": "133320",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 42,
+  "nombre": "KAIKEN SA",
+  "codigo": "133434",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 43,
+  "nombre": "VIÑA COBOS SA",
+  "codigo": "133368",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 44,
+  "nombre": "GRAND ESTATE S.A.S.",
+  "codigo": "186376",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 45,
+  "nombre": "ANDELUNA CELLARS SRL",
+  "codigo": "133467",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 46,
+  "nombre": "FINCAS PATAGONICAS SA",
+  "codigo": "133445",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 47,
+  "nombre": "LA CASA DEL REY SA",
+  "codigo": "133369",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 48,
+  "nombre": "MENDOZA VINEYARDS SA",
+  "codigo": "133457",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 49,
+  "nombre": "BODEGA PIEDRA NEGRA S.A.",
+  "codigo": "133334",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 50,
+  "nombre": "DULCOR SA",
+  "codigo": "192585",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 51,
+  "nombre": "BODEGAS Y VIÑEDOS LA ESPERANZA S.A.",
+  "codigo": "133787",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 52,
+  "nombre": "SOTTANO SA",
+  "codigo": "133534",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 53,
+  "nombre": "FINCA AGOSTINO HNOS SA",
+  "codigo": "133539",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 54,
+  "nombre": "BGAS Y VDOS MAURICIO LORCA S.A.",
+  "codigo": "133783",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 55,
+  "nombre": "K-BIN S.A.",
+  "codigo": "161838",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 56,
+  "nombre": "PACHA CO S.A.",
+  "codigo": "133587",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 57,
+  "nombre": "MORENO JOSE DANIEL",
+  "codigo": "190689",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 58,
+  "nombre": "AIRE JOVEN SRL",
+  "codigo": "195856",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 59,
+  "nombre": "BODEGA ATAMISQUE S.A.",
+  "codigo": "133705",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 60,
+  "nombre": "STAPHYLE S.A.",
+  "codigo": "142466",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 61,
+  "nombre": "ESTAB CONSERVEROS DON ANTONIO SRL",
+  "codigo": "190557",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 62,
+  "nombre": "BODEGAS Y VIÑEDOS RENACER S.A.",
+  "codigo": "133502",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 63,
+  "nombre": "LAGARDE SA",
+  "codigo": "133269",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 64,
+  "nombre": "FINCA FLICHMAN SA",
+  "codigo": "133265",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 65,
+  "nombre": "BODEGA VISTALBA S.A.",
+  "codigo": "133486",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 66,
+  "nombre": "ESTABLEC HUMBERTO CANALE SA",
+  "codigo": "133364",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 67,
+  "nombre": "RUBIO, JORGE ALBERTO",
+  "codigo": "133737",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 68,
+  "nombre": "FINCA EL NEVADO S.A.",
+  "codigo": "143507",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 69,
+  "nombre": "M ALBALADEJO SAIC Y F",
+  "codigo": "133682",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 70,
+  "nombre": "SOLFRUT SA",
+  "codigo": "165613",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 71,
+  "nombre": "BODEGAS BUDEGUER S.A.",
+  "codigo": "133846",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 72,
+  "nombre": "MONTEVIEJO SA",
+  "codigo": "133392",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 73,
+  "nombre": "FRUTAS SANCHEZ S.R.L.",
+  "codigo": "195274",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 74,
+  "nombre": "AIMURAI SA",
+  "codigo": "168007",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 75,
+  "nombre": "HORVINDUL S.R.L.",
+  "codigo": "195705",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 76,
+  "nombre": "CAVAS ROSELL BOHER SA",
+  "codigo": "133354",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 77,
+  "nombre": "AGRO ACEITUNERA SA",
+  "codigo": "164960",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 78,
+  "nombre": "ALTOS LAS HORMIGAS SAVIYC",
+  "codigo": "133311",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 79,
+  "nombre": "VIANI ORLANDO",
+  "codigo": "155374",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 80,
+  "nombre": "HUGO Y EDUARDO PULENTA BGAS VDOS SA",
+  "codigo": "133420",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 81,
+  "nombre": "FADEL ALEJANDRO ALBERTO",
+  "codigo": "173923",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 82,
+  "nombre": "LA IRIDE SRL",
+  "codigo": "162642",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 83,
+  "nombre": "LA RIOJANA COOP VIT DE LA RIOJA LTD",
+  "codigo": "133286",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 84,
+  "nombre": "TORNAGHI SOCIEDAD ANONIMA",
+  "codigo": "189002",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 85,
+  "nombre": "AGROINDUSTRIAS CIALPIL SA",
+  "codigo": "190396",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 86,
+  "nombre": "CONEJERO LACOMBE NICOLAS EZEQUIEL",
+  "codigo": "194238",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 87,
+  "nombre": "CLOS DE LOS SIETE SA",
+  "codigo": "133456",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 88,
+  "nombre": "FAMILIA CASSONE SA",
+  "codigo": "133357",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 89,
+  "nombre": "BGAS Y VDOS CROTTA SA",
+  "codigo": "133307",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 90,
+  "nombre": "RICCITELLI WINE COMPANY S. A.",
+  "codigo": "143807",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 91,
+  "nombre": "GRAPPOLO S.A.",
+  "codigo": "133564",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 92,
+  "nombre": "ANTONIO GONZALEZ S.A.",
+  "codigo": "154684",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 93,
+  "nombre": "FLECHAS DE LOS ANDES SA",
+  "codigo": "133500",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 94,
+  "nombre": "VDOS DE LA PATAGONIA SRL",
+  "codigo": "133443",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 95,
+  "nombre": "JOSE LUIS RONCHI E HIJOS S.R.L",
+  "codigo": "190407",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 96,
+  "nombre": "ROCA SA",
+  "codigo": "133346",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 97,
+  "nombre": "FINCAS DE AGRELO S.A.",
+  "codigo": "133710",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 98,
+  "nombre": "55 MALBEC S.A.",
+  "codigo": "155943",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 99,
+  "nombre": "BODEGA Y CAVAS DE WEINERT SA",
+  "codigo": "133260",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 100,
+  "nombre": "CASARENA BODEGAS Y VDOS S.A.",
+  "codigo": "133359",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 101,
+  "nombre": "AGRO ANDINA S. A. U.",
+  "codigo": "287370",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 102,
+  "nombre": "SUNLAND S.A.",
+  "codigo": "286927",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 103,
+  "nombre": "VINO TOURISM ARGENTINA SRL",
+  "codigo": "133797",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 104,
+  "nombre": "BELASCO DE BAQUEDANO S.A.",
+  "codigo": "133490",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 105,
+  "nombre": "SUCESIÓN DE HERAS ELOY",
+  "codigo": "190727",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 106,
+  "nombre": "BODEGAS CARO SA",
+  "codigo": "133403",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 107,
+  "nombre": "VALLE DE LA PUERTA SA",
+  "codigo": "133795",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 108,
+  "nombre": "JOSE MASTROENI SA",
+  "codigo": "133412",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 109,
+  "nombre": "BGA Y VDOS O. FOURNIER SA",
+  "codigo": "133384",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 110,
+  "nombre": "VIDES S.A.",
+  "codigo": "134589",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 111,
+  "nombre": "BENEGAS SA",
+  "codigo": "133426",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 112,
+  "nombre": "AMSA AGRONEGOCIOS S.A.",
+  "codigo": "194147",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 113,
+  "nombre": "RAMPULLA MARCO OSVALDO",
+  "codigo": "190357",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 114,
+  "nombre": "CRESPI RICARDO GABRIEL",
+  "codigo": "195895",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 115,
+  "nombre": "MESOPOTAMIAN DRINKS S.A.",
+  "codigo": "191335",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 116,
+  "nombre": "VALLE ESCONDIDO BGAS Y VDOS SA",
+  "codigo": "133471",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 117,
+  "nombre": "BODEGAS Y VIÑEDOS CASA MONTES S.A.",
+  "codigo": "133528",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 118,
+  "nombre": "Casa Pirque SA",
+  "codigo": "169989",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 119,
+  "nombre": "UVAS DEL VALLE S.A.",
+  "codigo": "143968",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 120,
+  "nombre": "POLO BODEGA Y VIÑEDOS S.A.",
+  "codigo": "134807",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 121,
+  "nombre": "NEG. Y EMPRENDIMIENTOS ZORZAL S.A.",
+  "codigo": "135196",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 122,
+  "nombre": "CORAZON DEL SOL SRL",
+  "codigo": "164451",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 123,
+  "nombre": "FINCA LUGILDE GOULART S.R.L.",
+  "codigo": "156913",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 124,
+  "nombre": "ACEITERA GENERAL DEHEZA S.A.",
+  "codigo": "170686",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 125,
+  "nombre": "INSP SALESIANA ARG NORTE ARTEMIDES",
+  "codigo": "165127",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 126,
+  "nombre": "INVERMEN S.A.",
+  "codigo": "133609",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 127,
+  "nombre": "MARIA Y ADELINA SA",
+  "codigo": "133421",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 128,
+  "nombre": "BDFM S.A.",
+  "codigo": "133393",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 129,
+  "nombre": "MIRAVALLES S.A.",
+  "codigo": "170234",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 130,
+  "nombre": "UVW S. A.",
+  "codigo": "189001",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 131,
+  "nombre": "BODEGA CHACRA SRL",
+  "codigo": "133498",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 132,
+  "nombre": "ACHAVAL- FERRER SA",
+  "codigo": "133366",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 133,
+  "nombre": "BEAU LIEU SA",
+  "codigo": "133527",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 134,
+  "nombre": "PERMASUR SA",
+  "codigo": "133508",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 135,
+  "nombre": "COTOPAXI S.A.",
+  "codigo": "285314",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 136,
+  "nombre": "CUARTO DOMINIO S.A.",
+  "codigo": "140669",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 137,
+  "nombre": "CUVELIER LOS ANDES SA",
+  "codigo": "133499",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 138,
+  "nombre": "J A RODRIGUEZ ACACIO E HIJ AIC SCPA",
+  "codigo": "195273",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 139,
+  "nombre": "GOYENECHEA SA",
+  "codigo": "133266",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 140,
+  "nombre": "TITTARELLI VITIV Y OLIVICOLA SA",
+  "codigo": "133339",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 141,
+  "nombre": "COOP VIT NUEVA CALIFORNIA LTD",
+  "codigo": "133287",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 142,
+  "nombre": "BGAS Y VDOS S. J. CARELLI SA",
+  "codigo": "133694",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 143,
+  "nombre": "OJO DE VINO SA",
+  "codigo": "133492",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 144,
+  "nombre": "V.F. VIÑEDOS SA",
+  "codigo": "195666",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 145,
+  "nombre": "MASI TUPUNGATO VIGNETI LA ARBOLEDA",
+  "codigo": "133543",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 146,
+  "nombre": "FINCA ABRIL SA",
+  "codigo": "133531",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 147,
+  "nombre": "ALMIC S.A.",
+  "codigo": "156431",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 148,
+  "nombre": "JEAN RIVIER E HIJOS SRL",
+  "codigo": "133292",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 149,
+  "nombre": "WHT S.A.",
+  "codigo": "133449",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 150,
+  "nombre": "Oscar Alberto Biondolillo",
+  "codigo": "153795",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 151,
+  "nombre": "FINCA FERRER S. A.",
+  "codigo": "133431",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 152,
+  "nombre": "ALTOCEDRO S.A.",
+  "codigo": "133676",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 153,
+  "nombre": "3SAPAS WINE COMPANY S. A.",
+  "codigo": "195560",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 154,
+  "nombre": "ANAIA WINES SA",
+  "codigo": "173318",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 155,
+  "nombre": "ENCUENTROS DEL SUR S.A.",
+  "codigo": "171130",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 156,
+  "nombre": "AMBROSIA DE TUPUNGATO S.A.",
+  "codigo": "154410",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 157,
+  "nombre": "TUXEDO SRL",
+  "codigo": "192209",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 158,
+  "nombre": "VARGAS ELIANA MARINA",
+  "codigo": "195484",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 159,
+  "nombre": "TAMM SRL",
+  "codigo": "193113",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 160,
+  "nombre": "CUCHILLAS DE LUNLUNTA SA",
+  "codigo": "133574",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 161,
+  "nombre": "ROLLAND WINE AND CONSULTING SA",
+  "codigo": "133786",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 162,
+  "nombre": "FINCA SOPHENIA S.A.",
+  "codigo": "133620",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 163,
+  "nombre": "BODEGA Y VIÑEDOS VIAMONTE SRL",
+  "codigo": "164286",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 164,
+  "nombre": "CK Y ASOCIADOS S.A.",
+  "codigo": "133627",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 165,
+  "nombre": "CUPRA VITIVINICOLO S.A.",
+  "codigo": "185179",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 166,
+  "nombre": "CHAQUEPE S.A.",
+  "codigo": "171385",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 167,
+  "nombre": "VINIFICADORA ACONCAGUA SA",
+  "codigo": "133546",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 168,
+  "nombre": "BODEGA DIAMANDES SA",
+  "codigo": "133711",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 169,
+  "nombre": "RIO DULCE SA",
+  "codigo": "133736",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 170,
+  "nombre": "CHEVAL DES ANDES SA",
+  "codigo": "165940",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 171,
+  "nombre": "VIÑEDOS CASA DE UCO SA",
+  "codigo": "165780",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 172,
+  "nombre": "PROVIVA SRL",
+  "codigo": "133444",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 173,
+  "nombre": "CARDON DEL VALLE S.R.L.",
+  "codigo": "155818",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 174,
+  "nombre": "PUERTO ANCONA SA",
+  "codigo": "133501",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 175,
+  "nombre": "R.J. VIÑEDOS SA",
+  "codigo": "133451",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 176,
+  "nombre": "NIVEN MARCOS DAVID",
+  "codigo": "161078",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 177,
+  "nombre": "LUIS SEGUNDO CORREAS SA",
+  "codigo": "133325",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 178,
+  "nombre": "ARCOMBE SRL",
+  "codigo": "165784",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 179,
+  "nombre": "CROWDFARMING WINE SAS",
+  "codigo": "186022",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 180,
+  "nombre": "BGAS. Y VDOS. DOMINGO HNOS S.R.L.",
+  "codigo": "133560",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 181,
+  "nombre": "MELEZCA SA",
+  "codigo": "133310",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 182,
+  "nombre": "LA SCALA DEL SUR S. A. S.",
+  "codigo": "192875",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 183,
+  "nombre": "NAVAS ALBERTO Y NAVAS ARIEL",
+  "codigo": "192689",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 184,
+  "nombre": "LA TRUITE S.A.",
+  "codigo": "180929",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 185,
+  "nombre": "MONASTERIO GIUDICE JUAN CARLOS",
+  "codigo": "195433",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 186,
+  "nombre": "ANTEQUERA JOSE LUIS",
+  "codigo": "191258",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 187,
+  "nombre": "CONSERVAS DOBLE J. S A",
+  "codigo": "195667",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 188,
+  "nombre": "PRINCIPE WALTER FABIAN",
+  "codigo": "193563",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 189,
+  "nombre": "FARES ARGENTINA SAS",
+  "codigo": "194881",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 190,
+  "nombre": "RUIZ FABRIZIO ROLANDO",
+  "codigo": "193007",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 191,
+  "nombre": "SUR BODEGAS Y VIÑEDOS SA",
+  "codigo": "133732",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 192,
+  "nombre": "FINCAS DON MARTINO SA",
+  "codigo": "133401",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 193,
+  "nombre": "CHACMOL S.A.",
+  "codigo": "193907",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 194,
+  "nombre": "CLOP , GUSTAVO Y CLOP, ORLANDO",
+  "codigo": "133655",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 195,
+  "nombre": "PURAMUN S.A.",
+  "codigo": "159444",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 196,
+  "nombre": "GOMEZ LAUREANO",
+  "codigo": "142694",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 197,
+  "nombre": "BODEGA JEAN BOUSQUET TUPUNGATO S.A.",
+  "codigo": "189150",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 198,
+  "nombre": "YUHAN S.A.",
+  "codigo": "133666",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 199,
+  "nombre": "MONTE QUIETO SA",
+  "codigo": "133517",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 200,
+  "nombre": "VIANA HERMANOS SRL",
+  "codigo": "133475",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 201,
+  "nombre": "CUARTO SURCO S.A",
+  "codigo": "135354",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 202,
+  "nombre": "ALTO REAL VIÑEDOS SA",
+  "codigo": "163061",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 203,
+  "nombre": "GUDAGEL WINE SAS",
+  "codigo": "194883",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 204,
+  "nombre": "MARQUES DE MONTECRISTO S.A.",
+  "codigo": "189235",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 205,
+  "nombre": "VIÑAS DE VERTEX S.A.",
+  "codigo": "166948",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 206,
+  "nombre": "GRUPO VITIV DE TUPUNGATO",
+  "codigo": "133361",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 207,
+  "nombre": "BOURNETT S A",
+  "codigo": "134904",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 208,
+  "nombre": "Stallocca Edgardo Luis",
+  "codigo": "152918",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 209,
+  "nombre": "EL LADO B SA",
+  "codigo": "165542",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 210,
+  "nombre": "EXPERIENCIA FATUVI UCO S.A.",
+  "codigo": "174058",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 211,
+  "nombre": "INVERSORA AGRELO SA",
+  "codigo": "135472",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 212,
+  "nombre": "DOS SANTOS PEREIRA & CIA SA",
+  "codigo": "195038",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 213,
+  "nombre": "ANDES FEDERALES S.A.",
+  "codigo": "193202",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 214,
+  "nombre": "FINCA VON WIGSTEIN S.A.",
+  "codigo": "142131",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 215,
+  "nombre": "FRANAZUMAR S. A. S.",
+  "codigo": "194419",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 216,
+  "nombre": "MORIXE HNOS S.A.C.I.",
+  "codigo": "174019",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 217,
+  "nombre": "FUNCKENHAUSEN S.A.",
+  "codigo": "133785",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 218,
+  "nombre": "OPEN WINGS S.A.",
+  "codigo": "159481",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 219,
+  "nombre": "NORTE BRILLANTE S. A. S.",
+  "codigo": "194417",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 220,
+  "nombre": "CARINAE SA",
+  "codigo": "133477",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 221,
+  "nombre": "BODEGA LAUREANO GOMEZ SAS",
+  "codigo": "193710",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 222,
+  "nombre": "VIÑAS EN FLOR S. R. L.",
+  "codigo": "178939",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 223,
+  "nombre": "FURLAN ABEL OMAR",
+  "codigo": "162326",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 224,
+  "nombre": "CIGAL SA",
+  "codigo": "134907",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 225,
+  "nombre": "BIO-ARGENTINA S.A.",
+  "codigo": "174127",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 226,
+  "nombre": "TRANSENERGY S.A.S.",
+  "codigo": "183786",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 227,
+  "nombre": "VINORUM SRL",
+  "codigo": "133481",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 228,
+  "nombre": "BODEGA VULLIEZ SERMET S.A.S",
+  "codigo": "186931",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 229,
+  "nombre": "BONFANTI ROBERTO JOSE",
+  "codigo": "133474",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 230,
+  "nombre": "BODEGA FURLOTTI S.A.",
+  "codigo": "162091",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 231,
+  "nombre": "TRONADOR S.A.COMERCIAL",
+  "codigo": "181861",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 232,
+  "nombre": "LOS SOCAVONES S.A.",
+  "codigo": "167421",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 233,
+  "nombre": "AGROINDUSTRIAS CARRICONDO",
+  "codigo": "167920",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 234,
+  "nombre": "JUGOS S A",
+  "codigo": "190702",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 235,
+  "nombre": "CIMARRON WINES SAS",
+  "codigo": "186023",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 236,
+  "nombre": "JASMINE MONET SRL",
+  "codigo": "168546",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 237,
+  "nombre": "HERAS PABLO",
+  "codigo": "192777",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 238,
+  "nombre": "DON CAYETANO SA",
+  "codigo": "194323",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 239,
+  "nombre": "JUNCAL S.A.",
+  "codigo": "162749",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 240,
+  "nombre": "VASIJA SECRETA S.A.",
+  "codigo": "142680",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 241,
+  "nombre": "APER S.R.L.",
+  "codigo": "180001",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 242,
+  "nombre": "ORLANDO HECTOR FABRICIO",
+  "codigo": "157715",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 243,
+  "nombre": "PI MESCHINI DANIELA FLORENCIA",
+  "codigo": "165609",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 244,
+  "nombre": "EUGENIO FERREYRA SOCIEDAD ANONIMA",
+  "codigo": "195258",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 245,
+  "nombre": "ALDOS WINE GROUP S. R. L.",
+  "codigo": "186355",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 246,
+  "nombre": "FINCA BANDINI S.A.U.",
+  "codigo": "174018",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 247,
+  "nombre": "LA VOCACION S.R.L.",
+  "codigo": "174230",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 248,
+  "nombre": "SYLVESTRA S.A.",
+  "codigo": "161143",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 249,
+  "nombre": "ALDO LUIS BIONDOLILLO Y ASOC SA",
+  "codigo": "133452",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 250,
+  "nombre": "FINCA 1948 S.A.",
+  "codigo": "174223",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 251,
+  "nombre": "DRESTI OSCAR GABRIEL",
+  "codigo": "155445",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 252,
+  "nombre": "CABALLITO MENDOCINO S.R.L",
+  "codigo": "190664",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 253,
+  "nombre": "FRANCISCO PUGA Y FAMILIA",
+  "codigo": "191451",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 254,
+  "nombre": "REGIONALES DE UCO S A",
+  "codigo": "287841",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 255,
+  "nombre": "MONDOVINO ARGENTINA S.A.",
+  "codigo": "133667",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 256,
+  "nombre": "FINCA DON EMILIO S.A.",
+  "codigo": "167724",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 257,
+  "nombre": "FORCONESI CRISTIAN RAUL",
+  "codigo": "133800",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 258,
+  "nombre": "SANCHEZ ELIA PABLO",
+  "codigo": "193196",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 259,
+  "nombre": "GIAQUINTA HERMANOS SRL",
+  "codigo": "133300",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 260,
+  "nombre": "ESCALA HUMANA WINES S.A.S.",
+  "codigo": "178630",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 261,
+  "nombre": "TELCC S.R.L.",
+  "codigo": "180177",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 262,
+  "nombre": "SATAO S.A.S",
+  "codigo": "185365",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 263,
+  "nombre": "BGA. MONTLAIZ S.A.",
+  "codigo": "173109",
+  "categoria": "B",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 264,
+  "nombre": "KINETA SOCIEDAD ANONIMA",
+  "codigo": "287451",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 265,
+  "nombre": "QUALE S.A.",
+  "codigo": "174780",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 266,
+  "nombre": "ASOC COOP DE LA E.E.A. MZA INTA",
+  "codigo": "157353",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 267,
+  "nombre": "MITRE FORTIN S.R.L.",
+  "codigo": "157789",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 268,
+  "nombre": "MUNDO REVES SA",
+  "codigo": "166838",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 269,
+  "nombre": "AGROINDUSTRIAS TIEMPO LIBRE S R L",
+  "codigo": "190801",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 270,
+  "nombre": "MANGATO WINE S.A.S.",
+  "codigo": "180155",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 271,
+  "nombre": "FRANCISCO ANTONIO MARTINEZ",
+  "codigo": "165455",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 272,
+  "nombre": "INCULTO S.A.",
+  "codigo": "170722",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 273,
+  "nombre": "ANCE SERGIO ISMAEL",
+  "codigo": "287371",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 274,
+  "nombre": "AR- AGRICULTURAL INVESTMENTS S.R.L",
+  "codigo": "190072",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 275,
+  "nombre": "FINCA ALGARVE SA",
+  "codigo": "133775",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 276,
+  "nombre": "LA LUZ DEL VINO S.A.",
+  "codigo": "133464",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 277,
+  "nombre": "BLANCO GABRIEL",
+  "codigo": "133299",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 278,
+  "nombre": "GOBELET SRL",
+  "codigo": "186635",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 279,
+  "nombre": "BADIE S.A.",
+  "codigo": "195252",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 280,
+  "nombre": "CALATAYUD JOSE RODRIGO",
+  "codigo": "196556",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 281,
+  "nombre": "CAMPO DE LOS POZUELOS SA",
+  "codigo": "186752",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 282,
+  "nombre": "JUAN JOSE CHAGLASIAN",
+  "codigo": "170993",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 283,
+  "nombre": "CASTEL CONEGLIANO S.A.",
+  "codigo": "182621",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 284,
+  "nombre": "BODEGAS Y VDOS SAN POLO SA",
+  "codigo": "133294",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 285,
+  "nombre": "BODEGA SALDUNGARAY S.A.",
+  "codigo": "143909",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 286,
+  "nombre": "LA GIOLINA S.A.",
+  "codigo": "142520",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 287,
+  "nombre": "A16 S.A.",
+  "codigo": "160662",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 288,
+  "nombre": "PEÑIWEN S.A.",
+  "codigo": "133662",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 289,
+  "nombre": "BODEGA DON DOMENICO SA",
+  "codigo": "133383",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 290,
+  "nombre": "FINCA PASQUINELLI S.A.",
+  "codigo": "288199",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 291,
+  "nombre": "CLEMENT SA",
+  "codigo": "185786",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 292,
+  "nombre": "DIDIER S.R.L.",
+  "codigo": "194203",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 293,
+  "nombre": "TOMAS STAHRINGER",
+  "codigo": "186008",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 294,
+  "nombre": "JOSE HERNANDEZ E HIJOS S. A.",
+  "codigo": "286065",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 295,
+  "nombre": "GARCIA MARILYN",
+  "codigo": "186010",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 296,
+  "nombre": "MATER VINI SA",
+  "codigo": "163908",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 297,
+  "nombre": "ANTUCURA S.A.",
+  "codigo": "133470",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 298,
+  "nombre": "ASENS PABLO MIGUEL",
+  "codigo": "133855",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 299,
+  "nombre": "BONETTO FRATELLI S.A.",
+  "codigo": "135193",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 300,
+  "nombre": "PASSIONATE WINE SA",
+  "codigo": "165990",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 301,
+  "nombre": "LOS VINOS DEL SOL S.A.",
+  "codigo": "189944",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 302,
+  "nombre": "FAMILIA DELMOTTE S.R.L.",
+  "codigo": "177237",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 303,
+  "nombre": "VIÑA FLIA COLOMBI S.A. EN FORMACION",
+  "codigo": "161524",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 304,
+  "nombre": "FAMILIA ZANCHETTA S.R.L.",
+  "codigo": "153780",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 305,
+  "nombre": "BALIANI ELSA SILVIA",
+  "codigo": "133830",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 306,
+  "nombre": "TIERRAS DEL ANDE S.A.",
+  "codigo": "133774",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 307,
+  "nombre": "GOLDEN WINES & VINEYARDS S.A.",
+  "codigo": "156275",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 308,
+  "nombre": "ABANICOS SAS",
+  "codigo": "192424",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 309,
+  "nombre": "VINOS CALCHAQUÍES S.A.S.",
+  "codigo": "179782",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 310,
+  "nombre": "EL RELATOR WINES SAS",
+  "codigo": "175990",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 311,
+  "nombre": "ALTA BIO SA",
+  "codigo": "193167",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 312,
+  "nombre": "PATTI CARMELO",
+  "codigo": "133291",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 313,
+  "nombre": "TIERRAS ALTAS S.A.",
+  "codigo": "159975",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 314,
+  "nombre": "BARTWINE S.A.",
+  "codigo": "172185",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 315,
+  "nombre": "VINO POR EL ARTE S. A. S.",
+  "codigo": "187771",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 316,
+  "nombre": "LA FINCA DE LOS VDOS IMPOSIBLES SA",
+  "codigo": "183059",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 317,
+  "nombre": "GROISMAN FEDERICO",
+  "codigo": "286096",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 318,
+  "nombre": "AZCONA JUAN FELIPE",
+  "codigo": "188281",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 319,
+  "nombre": "ESPA S.A.",
+  "codigo": "194516",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 320,
+  "nombre": "JOSE J REGINATO Y CIA SRL",
+  "codigo": "133329",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 321,
+  "nombre": "ACCURO WINES S.A.",
+  "codigo": "135237",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 322,
+  "nombre": "AGRESTIS SA",
+  "codigo": "133379",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 323,
+  "nombre": "MAROMA SA",
+  "codigo": "188565",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 324,
+  "nombre": "CALCAREO SAS",
+  "codigo": "195863",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 325,
+  "nombre": "LAS MAGNOLIAS S.R.L.",
+  "codigo": "179938",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 326,
+  "nombre": "DON RABANO S.R.L.",
+  "codigo": "195002",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 327,
+  "nombre": "FINCA MEDIALUNA S.A.S.",
+  "codigo": "180047",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 328,
+  "nombre": "ECHOS DU TERRAIN S. A. S.",
+  "codigo": "187730",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 329,
+  "nombre": "VINOS DE LA CORDILLERA S.R.L.",
+  "codigo": "285576",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 330,
+  "nombre": "VINOS DE POTRERO S.A.",
+  "codigo": "169239",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 331,
+  "nombre": "ASSI SA",
+  "codigo": "195858",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 332,
+  "nombre": "ALTERRA ESTATES S. A.",
+  "codigo": "286649",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 333,
+  "nombre": "SANTANA-GUIÑAZU S.A.",
+  "codigo": "177911",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 334,
+  "nombre": "PULTUN S. A. S.",
+  "codigo": "193347",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 335,
+  "nombre": "LAS ARCAS DE TOLOMBON SA",
+  "codigo": "164963",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 336,
+  "nombre": "FINCA DON CARLOS SA",
+  "codigo": "133463",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 337,
+  "nombre": "SEGATTA ORLANDO ANDRES",
+  "codigo": "164895",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 338,
+  "nombre": "SANTAMARIA SANTIAGO",
+  "codigo": "157664",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 339,
+  "nombre": "BGAS Y VDOS FIGUEROA HNOS SA",
+  "codigo": "133735",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 340,
+  "nombre": "ESPUMOSOS DEL VALLE S.A.S.",
+  "codigo": "286648",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 341,
+  "nombre": "TINO SLOW WINES S.A.S",
+  "codigo": "186009",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 342,
+  "nombre": "PAISAJES DEL SUR S. A. S.",
+  "codigo": "190164",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 343,
+  "nombre": "RODRIGUEZ DARIO CESAR",
+  "codigo": "192956",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 344,
+  "nombre": "OLIVARES DE DON IGNACIO SA",
+  "codigo": "165086",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 345,
+  "nombre": "CAVAS DEL ATUEL SA",
+  "codigo": "163902",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 346,
+  "nombre": "LA BRUJULA S.A.",
+  "codigo": "142465",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 347,
+  "nombre": "MIRALUNA S.R.L.",
+  "codigo": "156413",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 348,
+  "nombre": "SOLO CONTIGO SA",
+  "codigo": "164893",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 349,
+  "nombre": "MEVI SA",
+  "codigo": "133374",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 350,
+  "nombre": "DIAZ DELIA CRISTINA",
+  "codigo": "160365",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 351,
+  "nombre": "IDEAS LIMPIAS SA",
+  "codigo": "163745",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 352,
+  "nombre": "LA PRODUCTIVA S.A.",
+  "codigo": "152729",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 353,
+  "nombre": "INTERACTIVE INVESTMENTS S.A.S.",
+  "codigo": "286415",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 354,
+  "nombre": "RADOSAVAC ANDRADE JULIAN",
+  "codigo": "191336",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 355,
+  "nombre": "VIROJA SRL",
+  "codigo": "185785",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 356,
+  "nombre": "AUTOCTONO S.A.S.",
+  "codigo": "196236",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 357,
+  "nombre": "ALTO PATAGONIA SA",
+  "codigo": "169050",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 358,
+  "nombre": "3GROUP S. A.",
+  "codigo": "193728",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 359,
+  "nombre": "CONSULTINOS S. A.",
+  "codigo": "195259",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 360,
+  "nombre": "ORTIZ MAURICIO JAVIER",
+  "codigo": "179998",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 361,
+  "nombre": "BODEGA NUEVE CUMBRES S.A.",
+  "codigo": "190205",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 362,
+  "nombre": "LUCILA ISABEL BOMBAL SA",
+  "codigo": "193969",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 363,
+  "nombre": "PRODUCTOS DEL OESTE S A",
+  "codigo": "193566",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 364,
+  "nombre": "HINOJOSA JOSE E HINOJOSA RAMON",
+  "codigo": "141582",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 365,
+  "nombre": "CALIVISTA SRL",
+  "codigo": "164346",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 366,
+  "nombre": "TENONDE SA",
+  "codigo": "133343",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 367,
+  "nombre": "FINCA COLOMER SRL",
+  "codigo": "193897",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 368,
+  "nombre": "YAZID SOCIEDAD ANONIMA",
+  "codigo": "190047",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 369,
+  "nombre": "DRN WINES MENDOZA SAS",
+  "codigo": "194884",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 370,
+  "nombre": "ALTOS TERRUÑOS S.R.L.",
+  "codigo": "168183",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 371,
+  "nombre": "AGRO FW S.A. E.F.",
+  "codigo": "171486",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 372,
+  "nombre": "BODEGAS DMR S.R.L.",
+  "codigo": "170692",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 373,
+  "nombre": "C & P SUR S.A.",
+  "codigo": "168609",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 374,
+  "nombre": "DE BLASIS JUAN CARLOS",
+  "codigo": "163449",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 375,
+  "nombre": "ADRIAN NORMAN RIO",
+  "codigo": "134220",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 376,
+  "nombre": "CAVAGNARO JULIAN ENRIQUE",
+  "codigo": "134813",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 377,
+  "nombre": "MARLUI SRL",
+  "codigo": "164593",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 378,
+  "nombre": "NORD SUD S.A.",
+  "codigo": "157047",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 379,
+  "nombre": "BREGA GUSTAVO RAMON",
+  "codigo": "133515",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 380,
+  "nombre": "SPERI ARGENTINA SRL",
+  "codigo": "133461",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 381,
+  "nombre": "KONDOR VINEYARDS SA",
+  "codigo": "164054",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 382,
+  "nombre": "SAPHI S.A.",
+  "codigo": "159886",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 383,
+  "nombre": "CONTENEDORES AZUL S.A.",
+  "codigo": "190417",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 384,
+  "nombre": "VIDVAL SRL",
+  "codigo": "195397",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 385,
+  "nombre": "STRANGE BREWING S.A.",
+  "codigo": "175825",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 386,
+  "nombre": "CONQUEST WINES SAS",
+  "codigo": "186020",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 387,
+  "nombre": "FINCA LAS GLICINAS SA",
+  "codigo": "168136",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 388,
+  "nombre": "RIAS DE CAFAYATE SA",
+  "codigo": "192703",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 389,
+  "nombre": "GARCIA GABRIEL HERNAN",
+  "codigo": "185762",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 390,
+  "nombre": "JUAN CARLOS RICCO",
+  "codigo": "187330",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 391,
+  "nombre": "VIÑA BUENA S.R.L.",
+  "codigo": "167215",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 392,
+  "nombre": "SANCHEZ SALOMON SAS",
+  "codigo": "186002",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 393,
+  "nombre": "DIBIAGI TRANSPORTE INTERNAC S.A.",
+  "codigo": "181677",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 394,
+  "nombre": "KUMPA WINERY & ESTATE S. A. S",
+  "codigo": "193557",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 395,
+  "nombre": "FINCA ZHOUSE S. A.",
+  "codigo": "169476",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 396,
+  "nombre": "CHIMPAY LA RIOJA S.A.",
+  "codigo": "173883",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 397,
+  "nombre": "GUERRA WALTER ADRIAN",
+  "codigo": "286066",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 398,
+  "nombre": "TWO WINE ARTISTS",
+  "codigo": "189204",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 399,
+  "nombre": "PATAGONIA ASTIGARRAGA S.A.S.",
+  "codigo": "174694",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 400,
+  "nombre": "ECOCAMPO S. A. S.",
+  "codigo": "194546",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 401,
+  "nombre": "RETA MINOPRIO SANTIAGO",
+  "codigo": "152872",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 402,
+  "nombre": "ALTU PALKA S.R.L.",
+  "codigo": "156993",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 403,
+  "nombre": "BARROS NEGROS SA",
+  "codigo": "162581",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 404,
+  "nombre": "CALYPTRA BODEGA Y VÑEDOS S.A.S.",
+  "codigo": "175879",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 405,
+  "nombre": "TRASLAPIEDRA S.A.S.",
+  "codigo": "173924",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 406,
+  "nombre": "CASTRO MARTINEZ ANGEL NICOLAS",
+  "codigo": "190580",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 407,
+  "nombre": "MURUA PATRICIO SEBASTIAN",
+  "codigo": "193745",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 408,
+  "nombre": "GUSTAVO JUAN AGOSTINI",
+  "codigo": "185768",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 409,
+  "nombre": "ECONUD SA",
+  "codigo": "193906",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 410,
+  "nombre": "SENDEROS WINES S. A. S.",
+  "codigo": "191187",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 411,
+  "nombre": "PUNTA NEGRA SA",
+  "codigo": "166839",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 412,
+  "nombre": "AZZONI FEDERICO",
+  "codigo": "194266",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 413,
+  "nombre": "GASPARONI MARCOS GABRIEL",
+  "codigo": "180276",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 414,
+  "nombre": "FINCA LOS REARTES SA",
+  "codigo": "165820",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 415,
+  "nombre": "PELLERITE MIRIAM DEL CARMEN",
+  "codigo": "287660",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 416,
+  "nombre": "PUJANTE RAZETTO S. CAPI",
+  "codigo": "285818",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 417,
+  "nombre": "BODEGA COMEDOR S. A. S.",
+  "codigo": "196555",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 418,
+  "nombre": "ARRABIO SA",
+  "codigo": "186383",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 419,
+  "nombre": "MENDOZA MARIO NESTOR",
+  "codigo": "174695",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 420,
+  "nombre": "ALFONSA BEBIDAS S. R. L.",
+  "codigo": "194452",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 421,
+  "nombre": "CANOPUS S.R.L.",
+  "codigo": "176209",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 422,
+  "nombre": "ONOFRI MARIANA",
+  "codigo": "171648",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 423,
+  "nombre": "OIL NEUQUEN SA",
+  "codigo": "192266",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 424,
+  "nombre": "ORLANDO JULIETA",
+  "codigo": "195039",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 425,
+  "nombre": "MEDICINA REPRODUCTIVA S.A.",
+  "codigo": "285821",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 426,
+  "nombre": "FANINI PATERO SA",
+  "codigo": "168201",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 427,
+  "nombre": "CHACHINGO CRAFT BEER SA",
+  "codigo": "286416",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 428,
+  "nombre": "HEARTLAND SA",
+  "codigo": "192220",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 429,
+  "nombre": "SCOTTI WINES SIMPLE ASOCIACION",
+  "codigo": "171464",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 430,
+  "nombre": "PATAGONIA RIVER GUIDES S.A.",
+  "codigo": "172887",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 431,
+  "nombre": "CHAMAN WINES SA",
+  "codigo": "185808",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 432,
+  "nombre": "MESTIZO WINES S.A.S.",
+  "codigo": "180754",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 433,
+  "nombre": "TRES WINES S.A.",
+  "codigo": "135020",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 434,
+  "nombre": "SOUTH REAL ESTATE S.A.",
+  "codigo": "154049",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 435,
+  "nombre": "ESTABLECIMIENTO PUNTA AZUL S.A.",
+  "codigo": "141725",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 436,
+  "nombre": "BODEGA SALIX S.A.",
+  "codigo": "155642",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 437,
+  "nombre": "PI ALEJANDRO DANIEL",
+  "codigo": "190556",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 438,
+  "nombre": "LOS FUERA DE LINEA S. A. S.",
+  "codigo": "285820",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 439,
+  "nombre": "RODRIGUEZ SERGIO ANTONIO",
+  "codigo": "178372",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 440,
+  "nombre": "VENCHI ROSANA ANDREA",
+  "codigo": "182639",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 441,
+  "nombre": "TERRAZA MIGUEL ANGEL",
+  "codigo": "170691",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 442,
+  "nombre": "CIENTO VINEYARDS S. A. S.",
+  "codigo": "195857",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 443,
+  "nombre": "CAMUÑAS AGROENOLOGICA S. A. S.",
+  "codigo": "286647",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 444,
+  "nombre": "TESTA MARIA LAURA",
+  "codigo": "190165",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 445,
+  "nombre": "EUVITIS SA",
+  "codigo": "167781",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 446,
+  "nombre": "COINPLAST S.R.L.",
+  "codigo": "182805",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 447,
+  "nombre": "MAISTERRENA JUAN MARTIN",
+  "codigo": "189945",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 448,
+  "nombre": "OFA MACHINES & TOOLS S.R.L.",
+  "codigo": "192204",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 449,
+  "nombre": "EDUARDO EUGENIO IMBERTI",
+  "codigo": "186418",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 450,
+  "nombre": "PEPA WINES S. A. S.",
+  "codigo": "196554",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 451,
+  "nombre": "BIDARTE SOL MICAELA",
+  "codigo": "194115",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 452,
+  "nombre": "BODEGA SILVA VALENT S.A.",
+  "codigo": "194152",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 453,
+  "nombre": "FAMILIA ZAINA S.R.L.",
+  "codigo": "173444",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 454,
+  "nombre": "HIJOS DE SERGIO BALESTRA SA",
+  "codigo": "194160",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 455,
+  "nombre": "ERATOS S.A.S",
+  "codigo": "191654",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 456,
+  "nombre": "BODEGA IKAL SA",
+  "codigo": "169590",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 457,
+  "nombre": "RODRIGUEZ LOPEZ MARCELO ALEJANDRO",
+  "codigo": "178451",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 458,
+  "nombre": "Nakbe SA",
+  "codigo": "179060",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 459,
+  "nombre": "LUNA MAYA S. A. S",
+  "codigo": "194551",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 460,
+  "nombre": "FINCA OCHO CERROS S. A.",
+  "codigo": "194948",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 461,
+  "nombre": "CASA VINICOLA REYTER S.A.",
+  "codigo": "133755",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 462,
+  "nombre": "MONTE REAL SA",
+  "codigo": "133478",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 463,
+  "nombre": "MAAL S.A.",
+  "codigo": "157119",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 464,
+  "nombre": "CAVAS WINE LODGE SA",
+  "codigo": "133547",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 465,
+  "nombre": "DALCON SA",
+  "codigo": "165457",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 466,
+  "nombre": "PORRO ENRIQUE RUBEN",
+  "codigo": "164940",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 467,
+  "nombre": "ALNOGAR S.A.S",
+  "codigo": "133702",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 468,
+  "nombre": "VIVERO MERCIER ARGENTINA SA",
+  "codigo": "133485",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 469,
+  "nombre": "FINCA BETH SA",
+  "codigo": "165927",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 470,
+  "nombre": "BODEGA J A CICCHITTI SA",
+  "codigo": "133622",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 471,
+  "nombre": "URRUSPURU CELIA Y MARIA SOC HECHO",
+  "codigo": "164894",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 472,
+  "nombre": "ARVEN S.A.",
+  "codigo": "195387",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 473,
+  "nombre": "GAZER S.A.",
+  "codigo": "287661",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 474,
+  "nombre": "DAHER ROBERTO OMAR",
+  "codigo": "287292",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 475,
+  "nombre": "INDUSTRIAS ASA S.A.",
+  "codigo": "182045",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 476,
+  "nombre": "LOS PEÑITOS S.A.",
+  "codigo": "176892",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 477,
+  "nombre": "MENDAGRO S.A.",
+  "codigo": "182461",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 478,
+  "nombre": "TELLO RICARDO GERARDO",
+  "codigo": "287171",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 479,
+  "nombre": "JURADO RICARDO ALEJANDRO",
+  "codigo": "190163",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 480,
+  "nombre": "GAUCHO MALO SRL",
+  "codigo": "187686",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 481,
+  "nombre": "ANGEL NEGRO SRL",
+  "codigo": "186597",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 482,
+  "nombre": "SCALA TOMAS EUGENIO",
+  "codigo": "288180",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 483,
+  "nombre": "GOTZ CHRISTIAN PIERRE",
+  "codigo": "176665",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 484,
+  "nombre": "G.M.ABAD S. A. S",
+  "codigo": "194231",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 485,
+  "nombre": "VIT. EVEN.TUR.S.A.",
+  "codigo": "173805",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 486,
+  "nombre": "SURDELSUR COMPAÑIA CERVECERA SA.",
+  "codigo": "287053",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 487,
+  "nombre": "BROISSON S.A",
+  "codigo": "193970",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 488,
+  "nombre": "STRETCHAF S.A.S.",
+  "codigo": "287238",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 489,
+  "nombre": "POLDITOS SAS",
+  "codigo": "186675",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 490,
+  "nombre": "BODEGAS TORRELEONES S.A.",
+  "codigo": "191189",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 491,
+  "nombre": "LOGITEC SA",
+  "codigo": "193971",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 492,
+  "nombre": "HUANCACHE S.R.L.",
+  "codigo": "195483",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 493,
+  "nombre": "DESQUICIADO WINES S.A.S.",
+  "codigo": "178626",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 494,
+  "nombre": "TAN SOLO VINOS SA",
+  "codigo": "188264",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 495,
+  "nombre": "BARRIO TERESITA MARIA",
+  "codigo": "158735",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 496,
+  "nombre": "LA CONSTANCIA S.R.L.",
+  "codigo": "161506",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 497,
+  "nombre": "MONSALVE LUIS RAMON",
+  "codigo": "162662",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 498,
+  "nombre": "BODEGAS Y VIÑEDOS SANCHEZ SA",
+  "codigo": "165041",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 499,
+  "nombre": "FAVRETTO, JUAN LUCIANO Y ADELINO",
+  "codigo": "133588",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 500,
+  "nombre": "CAVE EXTREME SA",
+  "codigo": "133466",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 501,
+  "nombre": "LLIHUE SA",
+  "codigo": "133389",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 502,
+  "nombre": "GROSELJ, CARLOS",
+  "codigo": "133650",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 503,
+  "nombre": "MAREBBE SRL",
+  "codigo": "162924",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 504,
+  "nombre": "NOEMIA DE PATAGONIA BODEGA SA",
+  "codigo": "133418",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 505,
+  "nombre": "RODRIGUEZ ROLANDO ANTONIO",
+  "codigo": "154000",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 506,
+  "nombre": "APACHETA SA",
+  "codigo": "133489",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 507,
+  "nombre": "LUGILDE JOSE LUIS",
+  "codigo": "160401",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 508,
+  "nombre": "MASTRONARDI FEDERICO GABRIEL",
+  "codigo": "166394",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 509,
+  "nombre": "SIBI SA",
+  "codigo": "194517",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 510,
+  "nombre": "ESTEVES JAVIER SEBASTIAN",
+  "codigo": "175717",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 511,
+  "nombre": "AGRICOLA LOS ROBLES S.R.L.",
+  "codigo": "171031",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 512,
+  "nombre": "IANNIZZOTTO AGUSTINA",
+  "codigo": "186751",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 513,
+  "nombre": "GUIDONE MARIA LAURA",
+  "codigo": "285521",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 514,
+  "nombre": "DUPONT FERNANDO MARIA",
+  "codigo": "287195",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 515,
+  "nombre": "LOS VALIENTES S.A.",
+  "codigo": "176104",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 516,
+  "nombre": "FISHING WINE S.A.S.",
+  "codigo": "181851",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 517,
+  "nombre": "JUGUETES PERDIDOS CERV.ARTESAN. SRL",
+  "codigo": "174407",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 518,
+  "nombre": "CIAGLO DISPARTE CHRISTIAN DANIEL",
+  "codigo": "288352",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 519,
+  "nombre": "MUNICIPALIDAD DE CUTRAL CO",
+  "codigo": "167853",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 520,
+  "nombre": "SCHONFELD S.R.L.",
+  "codigo": "286403",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 521,
+  "nombre": "QUIROGA DANIEL FEDERICO",
+  "codigo": "176664",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 522,
+  "nombre": "LOMBRONI SEBASTIAN",
+  "codigo": "193240",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 523,
+  "nombre": "OLIOINVERSIONES GLAM S.A.",
+  "codigo": "288034",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 524,
+  "nombre": "FINCA EL TALA SAS",
+  "codigo": "192733",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 525,
+  "nombre": "EL LABERINTO SRL",
+  "codigo": "190688",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 526,
+  "nombre": "GONZALO ANTONIO MACHUCA",
+  "codigo": "186417",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 527,
+  "nombre": "TELEDRIFT ARGENTINA S.A.",
+  "codigo": "166993",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 528,
+  "nombre": "FINCAS DON NICASIO S.A.",
+  "codigo": "180319",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 529,
+  "nombre": "PIAMONTE MENDOZA SA",
+  "codigo": "133505",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 530,
+  "nombre": "FAMILIA BARBIER SA",
+  "codigo": "133706",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 531,
+  "nombre": "BODEGA NANNI S.A.",
+  "codigo": "155760",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 532,
+  "nombre": "FRANZINI MARIA TERESA",
+  "codigo": "164830",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 533,
+  "nombre": "ALTAMIRA SA",
+  "codigo": "162600",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 534,
+  "nombre": "LAS CASUARINAS S.A.",
+  "codigo": "142909",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 535,
+  "nombre": "MAT S.R.L.",
+  "codigo": "161567",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 536,
+  "nombre": "LA CHAMPAÑERA S.A.",
+  "codigo": "160674",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 537,
+  "nombre": "FINCA SIETE PUERTAS SA",
+  "codigo": "164559",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 538,
+  "nombre": "CUATRO FINCAS SA",
+  "codigo": "165606",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 539,
+  "nombre": "FINCA DOS PUENTES SA",
+  "codigo": "164829",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 540,
+  "nombre": "PEREZ HNOS SA",
+  "codigo": "163178",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 541,
+  "nombre": "SOLVENCIA SA",
+  "codigo": "133768",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 542,
+  "nombre": "GENNARI SA",
+  "codigo": "133468",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 543,
+  "nombre": "MORENO SERGIO FEDERICO",
+  "codigo": "175963",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 544,
+  "nombre": "MACOMITAS S.R.L.",
+  "codigo": "288723",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 545,
+  "nombre": "NORTE WINE S. A. S.",
+  "codigo": "288351",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 546,
+  "nombre": "CARMINE GRANATA BGAS Y VDOS",
+  "codigo": "133315",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ },
+ {
+  "id": 547,
+  "nombre": "GRUPO ANESTHA ARRECIFES SA",
+  "codigo": "288778",
+  "categoria": "C",
+  "direccion": "",
+  "lat": null,
+  "lng": null
+ }
+]

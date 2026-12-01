@@ -1,0 +1,98 @@
+import { useEffect, useState } from 'react'
+
+export const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
+export const norm = (s = '') => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+export const fmtHora = (t) => (t ? new Date(t).toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit' }) : '--:--')
+export const fmtFecha = (t) => new Date(t).toLocaleDateString('es-AR', { weekday: 'long', day: '2-digit', month: '2-digit', year: 'numeric' })
+export const fmtFechaCorta = (t) => new Date(t).toLocaleDateString('es-AR')
+export const dur = (ms) => {
+  if (ms == null || ms < 0) return '-'
+  const m = Math.round(ms / 60000)
+  return m >= 60 ? `${Math.floor(m / 60)}h ${String(m % 60).padStart(2, '0')}min` : `${m} min`
+}
+export const mapsLink = (lat, lng) => `https://maps.google.com/?q=${lat},${lng}`
+export const dirUrl = (c) =>
+  c.lat != null && c.lng != null
+    ? `https://www.google.com/maps/dir/?api=1&destination=${c.lat},${c.lng}`
+    : `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(c.nombre + ' Argentina')}`
+
+export const abrir = (url) => {
+  const w = window.open(url, '_blank')
+  if (!w) window.location.href = url
+}
+export const wa = (text) => abrir('https://wa.me/?text=' + encodeURIComponent(text))
+
+export const getPos = () =>
+  new Promise((res) => {
+    if (!navigator.geolocation) return res(null)
+    navigator.geolocation.getCurrentPosition(
+      (p) => res({ lat: +p.coords.latitude.toFixed(6), lng: +p.coords.longitude.toFixed(6) }),
+      () => res(null),
+      { enableHighAccuracy: true, timeout: 15000, maximumAge: 10000 }
+    )
+  })
+
+export function parseMapsLink(s = '') {
+  let t = s
+  try { t = decodeURIComponent(s) } catch { /* ignore */ }
+  const pats = [
+    /!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/,
+    /@(-?\d+\.\d+),(-?\d+\.\d+)/,
+    /[?&](?:q|ll|query|destination|center)=\+?(-?\d+\.\d+),\s*\+?(-?\d+\.\d+)/,
+    /^\s*(-?\d+\.\d+)\s*,\s*(-?\d+\.\d+)\s*$/
+  ]
+  for (const p of pats) {
+    const m = t.match(p)
+    if (m) {
+      const lat = +m[1], lng = +m[2]
+      if (Math.abs(lat) <= 90 && Math.abs(lng) <= 180) return { lat, lng }
+    }
+  }
+  return null
+}
+
+export function compressImage(file, max = 900, q = 0.6) {
+  return new Promise((res, rej) => {
+    const img = new Image()
+    const url = URL.createObjectURL(file)
+    img.onload = () => {
+      const s = Math.min(1, max / Math.max(img.width, img.height))
+      const c = document.createElement('canvas')
+      c.width = Math.round(img.width * s)
+      c.height = Math.round(img.height * s)
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height)
+      URL.revokeObjectURL(url)
+      res(c.toDataURL('image/jpeg', q))
+    }
+    img.onerror = rej
+    img.src = url
+  })
+}
+
+let warned = false
+export function useLS(key, init) {
+  const mk = () => (typeof init === 'function' ? init() : init)
+  const [v, setV] = useState(() => {
+    try {
+      const r = localStorage.getItem(key)
+      return r != null ? JSON.parse(r) : mk()
+    } catch { return mk() }
+  })
+  useEffect(() => {
+    try { localStorage.setItem(key, JSON.stringify(v)) }
+    catch (e) {
+      if (!warned) { warned = true; alert('Memoria del teléfono llena: no se pudo guardar. Exportá/borrá viajes viejos del Historial.') }
+    }
+  }, [key, v])
+  return [v, setV]
+}
+
+export function downloadBlob(blob, name) {
+  const a = document.createElement('a')
+  a.href = URL.createObjectURL(blob)
+  a.download = name
+  document.body.appendChild(a)
+  a.click()
+  a.remove()
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000)
+}
